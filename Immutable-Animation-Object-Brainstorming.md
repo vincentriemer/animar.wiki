@@ -36,7 +36,8 @@
 Animar = require('animar')({ dev: true }); // dev option will enable more descriptive errors and console logging (see 'Logging Brainstorming' below)
 
 // Adding an Animation
-Animar.addAnimation(element: HTMLElement, attribute: string, destination: number, duration: number, ease: Function);
+// * `ease` can be either a function or a string name of a builtin preset
+Animar.addAnimation(element, attribute, destination, duration, ease);
 ```
 
 ## Logging Brainstorming
