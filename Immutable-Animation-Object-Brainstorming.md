@@ -1,6 +1,6 @@
 # Brainstorming
 
-## Immutable Global Object
+## Immutable Global Object Spec
 
 ``` javascript
 {
@@ -9,17 +9,18 @@
       'style-name' : {
         'model' : 0,
         'animations' : (
-          [0, 0, 50, 60],
-          [10, 0, 130, 120]
+          { 
+            'values' : [0, 0, 50, 60],
+            'easingFunction' : Function
+          }
         ),
-        'easingFunction' : Function
       }
     }
   }
 }
 ```
 
-## Animation List Spec
+## Animation Values Spec
 
 | Index   | Definition        |
 | -------:|:----------------- |
