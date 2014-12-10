@@ -28,3 +28,17 @@
 | 2       | Start Value       |
 | 3       | Change in Value   |
 | 4       | Total Iterations  |
+
+## Animation API Spec
+
+``` javascript
+// Module Initialization
+Animar = require('animar')({ dev: true }); // dev option will enable more descriptive errors and console logging (see 'Logging Brainstorming' below)
+
+// Adding an Animation
+Animar.addAnimation(element: HTMLElement, attribute: string, destination: number, duration: number, ease: Function);
+```
+
+## Logging Brainstorming
+
+ - [LogLevel](http://pimterry.github.io/loglevel/): This seems nice and minimal
