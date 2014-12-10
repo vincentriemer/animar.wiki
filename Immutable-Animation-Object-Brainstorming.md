@@ -3,15 +3,15 @@
 ## Immutable Global Object Spec
 
 ``` javascript
-{
-  HTMLElement : {
-    'attribute' : {
-      'style-name' : {
-        'model' : 0,
-        'animations' : (
-          { 
-            'values' : [0, 0, 50, 60],
-            'easingFunction' : Function
+{ // Map
+  HTMLElement : { // Map
+    'attribute' : { // Map
+      'style-name' : { // Map
+        'model' : 0, // Number
+        'animations' : ( // Set
+          { // Map
+            'values' : [0, 0, 50, 60], // List
+            'easingFunction' : Function // Function
           }
         ),
       }
