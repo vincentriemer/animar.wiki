@@ -13,7 +13,7 @@
             'values' : [0, 0, 50, 60], // List
             'easingFunction' : Function // Function
           }
-        ),
+        )
       }
     }
   }
