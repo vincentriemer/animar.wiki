@@ -1,4 +1,4 @@
-# Brainstorming
+# Spec Brainstorming
 
 ## Animation State Object Spec
 
