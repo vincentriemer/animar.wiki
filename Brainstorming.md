@@ -72,7 +72,8 @@ Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, destina
 
 ## Features to be Implemented
 
-* Animation Chaining
+* Animation Chaining (can either explicitly implement or achieve using promises)
 * Pause, Resume, Cancel, and Skip global functions
 * Elastic Easing Functions
-* Global Hardware Acceleration Option
+* Hardware Acceleration Option
+* Timescale Adjustment Option/Method
