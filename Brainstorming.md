@@ -1,6 +1,6 @@
 # Brainstorming
 
-## Immutable Global Object Spec
+## Animation State Object Spec
 
 ``` javascript
 { // Map
