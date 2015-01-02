@@ -45,8 +45,7 @@ var options = {  // all parameters here (including the object itself) are option
 }
 
 // Adding an Animation
-// * `ease` can be either a function or a string name of a builtin preset
-Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, destination: Number|Function options: Object);
+Animar.add(element: HTMLElement|Array, attribute: String|Array, destination: Number|Function options: Object);
 ```
 
 ## Animatable Parameters
@@ -77,3 +76,4 @@ Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, destina
 * Elastic Easing Functions
 * Hardware Acceleration Option
 * Timescale Adjustment Option/Method
+* Responsive Animations
