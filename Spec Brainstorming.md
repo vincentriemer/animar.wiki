@@ -9,24 +9,18 @@
       'model' : 0, // Number
       'animations' : [ // List
         { // Object
-          'values' : [0, 0, 50, 60], // List
-          'ease' : Function,
-          'delay' : Number
+          'delay': Number,
+          'currentIteration': Number,
+          'startValue': Number,
+          'changeInValue': Number,
+          'totalIterations': Number,
+          'ease' : Function
         },
       ]
     }
   }
 }
 ```
-
-## Animation Values
-
-| Index   | Definition        |
-| -------:|:----------------- |
-| 0       | Current Iteration |
-| 1       | Start Value       |
-| 2       | Change in Value   |
-| 3       | Total Iterations  |
 
 ## Animation API
 
