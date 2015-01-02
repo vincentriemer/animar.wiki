@@ -39,8 +39,9 @@ var options = {  // all parameters here (including the object itself) are option
   start: Number|Function,
   duration: Number,
   delay: Number,
+  loop: Boolean,
   easing: String|Function,
-  loop: Boolean
+  damping: Number  // for elastic easing functions
 }
 
 // Adding an Animation
