@@ -34,16 +34,19 @@
 Animar = require('animar')();
 
 // The options object
-var options = {
+var options = {  // all parameters here (including the object itself) are optional
   start: Number|Function,
-  destination: Number|Function,
   duration: Number,
-  easing: String|Function
+  delay: Number,
+  easing: String|Function,
+  onStart: Function,
+  onComplete: Function,
+  loop: Boolean
 }
 
 // Adding an Animation
 // * `ease` can be either a function or a string name of a builtin preset
-Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, options: Object);
+Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, destination: Number|Function options: Object);
 ```
 
 ## Animatable Parameters
@@ -66,3 +69,10 @@ Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, options
 * RotateY
 * RotateZ
 * Perspective
+
+## Features to be Implemented
+
+* Animation Chaining
+* Pause, Resume, Cancel, and Skip global functions
+* Elastic Easing Functions
+* Global Hardware Acceleration Option
