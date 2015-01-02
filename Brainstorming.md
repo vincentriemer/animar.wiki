@@ -5,7 +5,7 @@
 ``` javascript
 { // Map
   HTMLElement : { // Map
-    'attribute' : { // Map
+    'attribute' : { // Object
       'model' : 0, // Number
       'animations' : [ // List
         { // Object
