@@ -45,3 +45,19 @@ var options = {
 // * `ease` can be either a function or a string name of a builtin preset
 Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, options: Object);
 ```
+
+## Animatable Parameters
+
+### Currently Supports
+
+* TranslateX
+* TranslateY
+* ScaleX
+* ScaleY
+* Rotate
+* Opacity
+
+### In-Developement/Under Consideration
+
+* TranslateZ
+* Scale
