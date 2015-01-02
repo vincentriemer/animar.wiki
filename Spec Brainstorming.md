@@ -1,6 +1,6 @@
 # Spec Brainstorming
 
-## Animation State Object Spec
+## Animation State Object
 
 ``` javascript
 { // Map
@@ -19,7 +19,7 @@
 }
 ```
 
-## Animation Values Spec
+## Animation Values
 
 | Index   | Definition        |
 | -------:|:----------------- |
@@ -28,7 +28,7 @@
 | 2       | Change in Value   |
 | 3       | Total Iterations  |
 
-## Animation API Spec
+## Animation API
 
 ``` javascript
 // Module Initialization
