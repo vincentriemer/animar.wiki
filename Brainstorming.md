@@ -45,7 +45,3 @@ var options = {
 // * `ease` can be either a function or a string name of a builtin preset
 Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, options: Object);
 ```
-
-## Logging Brainstorming
-
- - [LogLevel](http://pimterry.github.io/loglevel/): This seems nice and minimal
