@@ -9,8 +9,9 @@
       'model' : 0, // Number
       'animations' : [ // List
         { // Object
-          'values' : [0, 0, 50, 60, 0], // List
-          'ease' : Function // Function
+          'values' : [0, 0, 50, 60], // List
+          'ease' : Function,
+          'delay' : Number
         },
       ]
     }
@@ -26,7 +27,6 @@
 | 1       | Start Value       |
 | 2       | Change in Value   |
 | 3       | Total Iterations  |
-| 4       | Delay             |
 
 ## Animation API Spec
 
