@@ -61,3 +61,8 @@ Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, options
 
 * TranslateZ
 * Scale
+* ScaleZ
+* RotateX
+* RotateY
+* RotateZ
+* Perspective
