@@ -9,7 +9,7 @@
       'model' : 0, // Number
       'animations' : [ // List
         { // Object
-          'values' : [0, 0, 50, 60], // List
+          'values' : [0, 0, 50, 60, 0], // List
           'ease' : Function // Function
         },
       ]
@@ -22,10 +22,11 @@
 
 | Index   | Definition        |
 | -------:|:----------------- |
-| 1       | Current Iteration |
-| 2       | Start Value       |
-| 3       | Change in Value   |
-| 4       | Total Iterations  |
+| 0       | Current Iteration |
+| 1       | Start Value       |
+| 2       | Change in Value   |
+| 3       | Total Iterations  |
+| 4       | Delay             |
 
 ## Animation API Spec
 
