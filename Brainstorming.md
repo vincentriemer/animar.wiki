@@ -31,11 +31,19 @@
 
 ``` javascript
 // Module Initialization
-Animar = require('animar')({ dev: true }); // dev option will enable more descriptive errors and console logging (see 'Logging Brainstorming' below)
+Animar = require('animar')();
+
+// The options object
+var options = {
+  start: Number|Function,
+  destination: Number|Function,
+  duration: Number,
+  easing: String|Function
+}
 
 // Adding an Animation
 // * `ease` can be either a function or a string name of a builtin preset
-Animar.addAnimation(element, attribute, destination, duration, ease);
+Animar.addAnimation(element: HTMLElement|Array, attribute: String|Array, options: Object);
 ```
 
 ## Logging Brainstorming
