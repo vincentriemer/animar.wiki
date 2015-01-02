@@ -40,7 +40,6 @@ var options = {  // all parameters here (including the object itself) are option
   delay: Number,
   easing: String|Function,
   onStart: Function,
-  onComplete: Function,
   loop: Boolean
 }
 
