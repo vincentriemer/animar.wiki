@@ -7,12 +7,12 @@
   HTMLElement : { // Map
     'attribute' : { // Map
       'model' : 0, // Number
-      'animations' : ( // Set
-        { // Map
+      'animations' : [ // List
+        { // Object
           'values' : [0, 0, 50, 60], // List
           'ease' : Function // Function
-        }
-      )
+        },
+      ]
     }
   }
 }
