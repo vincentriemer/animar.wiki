@@ -13,7 +13,7 @@
           'startValue': Number,
           'changeInValue': Number,
           'totalIterations': Number,
-          'ease' : Function,
+          'easingFunction' : Function,
           'loop' : Boolean
         },
       ]
