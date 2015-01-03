@@ -9,12 +9,12 @@
       'model' : 0, // Number
       'animations' : [ // List
         { // Object
-          'delay': Number,
           'currentIteration': Number,
           'startValue': Number,
           'changeInValue': Number,
           'totalIterations': Number,
-          'ease' : Function
+          'ease' : Function,
+          'loop' : Boolean
         },
       ]
     }
@@ -30,12 +30,12 @@ Animar = require('animar')();
 
 // The options object
 var options = {  // all parameters here (including the object itself) are optional
-  start: Number|Function,
-  duration: Number,
-  delay: Number,
-  loop: Boolean,
-  easing: String|Function,
-  damping: Number  // for elastic easing functions
+  start: Number|Function, // default: queried from DOM
+  duration: Number, // default: 60 frames (1 second)
+  delay: Number, // default: 0
+  loop: Boolean, // default: false
+  easing: String|Function, // default: "linear"
+  damping: Number  // for elastic easing functions | default: 0.9
 }
 
 // Adding an Animation
@@ -71,3 +71,4 @@ Animar.add(element: HTMLElement|Array, attribute: String|Array, destination: Num
 * Hardware Acceleration Option
 * Timescale Adjustment Option/Method
 * Responsive Animations
+* Looping
