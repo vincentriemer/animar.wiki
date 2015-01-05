@@ -71,4 +71,4 @@ Animar.add(element: HTMLElement|Array, attribute: String|Array, destination: Num
 * Hardware Acceleration Option
 * Timescale Adjustment Option/Method
 * Responsive Animations
-* Looping
+* ~~Looping~~
