@@ -65,7 +65,7 @@ Animar.add(element: HTMLElement|Array, attribute: String|Array, destination: Num
 
 ## Features to be Implemented
 
-* Animation Chaining (and/then)
+* ~~Animation Chaining (and/then)~~
 * Pause, Resume, Cancel, and Skip global functions
 * Elastic Easing Functions
 * Hardware Acceleration Option
